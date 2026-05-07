@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "pais": "Brasil",
+    "capital": "Brasília",
+    "bandeira": "🇧🇷"
+  },
+  {
+    "id": 2,
+    "pais": "Argentina",
+    "capital": "Buenos Aires",
+    "bandeira": "🇦🇷"
+  },
+  {
+    "id": 3,
+    "pais": "Chile",
+    "capital": "Santiago",
+    "bandeira": "🇨🇱"
+  },
+  {
+    "id": 4,
+    "pais": "Paraguai",
+    "capital": "Asunción",
+    "bandeira": "🇵🇾"
+  },
+  {
+    "id": 5,
+    "pais": "Uruguai",
+    "capital": "Montevideo",
+    "bandeira": "🇺🇾"
+  },
+  {
+    "id": 6,
+    "pais": "Estados Unidos",
+    "capital": "Washington, D.C.",
+    "bandeira": "🇺🇸"
+  },
+  {
+    "id": 7,
+    "pais": "Canadá",
+    "capital": "Ottawa",
+    "bandeira": "🇨🇦"
+  },
+  {
+    "id": 8,
+    "pais": "México",
+    "capital": "Ciudad de México",
+    "bandeira": "🇲🇽"
+  }
+]
